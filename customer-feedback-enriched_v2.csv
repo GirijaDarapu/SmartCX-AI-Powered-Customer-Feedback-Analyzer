@@ -1,0 +1,76 @@
+User Comment,Source,Date,Predicted Sentiment,Predicted Theme,Urgency Score,Sentiment Confidence,Theme Confidence
+I love this product!,Twitter,2023-06-15 09:23:14,Positive,Feature Request,Low Urgency,0.917,0.353
+The service was terrible.,Yelp Reviews,2023-06-15 11:45:32,Negative,Feature Request,Low Urgency,0.975,0.339
+This movie is amazing!,IMDb,2023-06-15 14:10:22,Positive,Feature Request,Low Urgency,0.947,0.582
+I'm so disappointed with their customer support.,Online Forum,2023-06-15 17:35:11,Negative,Customer Support,Low Urgency,0.965,0.891
+Just had the best meal of my life!,TripAdvisor,2023-06-16 08:50:59,Positive,Feature Request,Low Urgency,0.966,0.369
+The quality of this product is subpar.,Amazon Reviews,2023-06-16 10:15:27,Negative,Feature Request,Low Urgency,0.963,0.313
+I can't stop listening to this song. It's incredible!,Spotify,2023-06-16 13:40:18,Positive,Feature Request,Low Urgency,0.622,0.406
+Their website is so user-friendly. Love it!,Website Testimonial,2023-06-16 16:05:36,Positive,Checkout Process,Low Urgency,0.764,0.285
+I loved the movie! It was fantastic!,IMDb,2023-07-02 09:12:34,Positive,Feature Request,Low Urgency,0.955,0.462
+The customer service was terrible.,Yelp Reviews,2023-07-02 10:45:21,Negative,Customer Support,Low Urgency,0.979,0.56
+This book made me feel inspired. Highly recommended!,Goodreads,2023-07-02 12:34:56,Positive,Feature Request,Low Urgency,0.867,0.336
+I'm extremely disappointed with their product quality.,Online Store,2023-07-02 15:21:43,Negative,Feature Request,High Urgency,0.986,0.305
+Just had the most amazing vacation! I can't wait to go back.,TripAdvisor,2023-07-02 18:01:23,Positive,Checkout Process,Low Urgency,0.89,0.326
+The food at this restaurant was awful. Never going back again!,Zomato,2023-07-02 20:45:37,Negative,Feature Request,High Urgency,0.969,0.583
+I can't stop listening to this song. It's my new favorite!,Spotify,2023-07-03 09:17:52,Positive,Feature Request,Low Urgency,0.572,0.39
+Their website is so confusing and poorly designed.,Website Review,2023-07-03 11:59:18,Negative,Feature Request,Low Urgency,0.804,0.312
+I had an incredible experience at the theme park. So much fun!,Trip Report,2023-07-03 14:40:05,Positive,Feature Request,Low Urgency,0.861,0.431
+The product arrived damaged. Very disappointed.,Online Store,2023-07-03 17:25:09,Negative,Checkout Process,High Urgency,0.958,0.294
+The concert was absolutely breathtaking. Best performance ever!,Event Review,2023-07-03 20:15:33,Positive,Feature Request,Low Urgency,0.931,0.605
+I had a terrible experience with their customer support.,Online Chat,2023-07-04 08:32:41,Negative,Customer Support,High Urgency,0.967,0.889
+This movie is a masterpiece! I was blown away.,IMDb,2023-07-04 14:05:27,Positive,Feature Request,Low Urgency,0.901,0.527
+The customer service at this store is top-notch.,Yelp Reviews,2023-07-04 16:35:19,Positive,Customer Support,Low Urgency,0.98,0.408
+I'm disappointed with the ending of this book. It fell flat.,Goodreads,2023-07-04 19:18:53,Negative,Feature Request,Low Urgency,0.887,0.222
+The product I received was damaged. Unacceptable.,Online Store,2023-07-04 21:52:41,Negative,Checkout Process,High Urgency,0.989,0.329
+Just had the worst flight experience. Delayed and rude staff.,Airline Review,2023-07-05 09:10:15,Negative,Feature Request,High Urgency,0.987,0.516
+The hotel stay was absolutely amazing! Luxury at its finest.,TripAdvisor,2023-07-05 12:30:08,Positive,Onboarding,Low Urgency,0.952,0.399
+The food at this restaurant was outstanding. Highly recommended!,Zomato,2023-07-05 15:45:32,Positive,Feature Request,Low Urgency,0.956,0.517
+This playlist is my go-to for workouts. Energizing and motivating!,Spotify,2023-07-05 18:20:17,Positive,Feature Request,Low Urgency,0.624,0.304
+I had a frustrating experience navigating through their website.,Website Review,2023-07-05 21:05:44,Negative,Checkout Process,High Urgency,0.75,0.337
+The roller coaster ride was thrilling! Heart-pounding excitement!,Theme Park Review,2023-07-06 08:48:39,Positive,Feature Request,Low Urgency,0.915,0.366
+The product I ordered never arrived. Terrible service.,Online Store,2023-07-06 11:25:56,Negative,Feature Request,High Urgency,0.979,0.334
+I can't get enough of this band. Their music is incredible!,Music Review,2023-07-06 14:15:23,Positive,Feature Request,Low Urgency,0.66,0.442
+I had a great chat with their customer support. Helpful and friendly.,Online Chat,2023-07-06 17:02:11,Positive,Customer Support,Low Urgency,0.847,0.898
+This restaurant has the most delicious food. I can't wait to go back!,TripAdvisor,2023-07-09 09:12:54,Positive,Feature Request,Low Urgency,0.858,0.442
+The product I purchased broke within a week. Poor quality.,Online Store,2023-07-09 11:45:32,Negative,Checkout Process,High Urgency,0.958,0.298
+This book is thought-provoking and beautifully written. Highly recommended!,Goodreads,2023-07-09 14:23:18,Positive,Feature Request,Low Urgency,0.69,0.346
+The customer service at this store is exceptional. They went above and beyond.,Retail Store,2023-07-09 17:05:46,Positive,Customer Support,Low Urgency,0.987,0.453
+I had a terrible experience with their technical support. No resolution.,Online Helpdesk,2023-07-09 19:40:27,Negative,Customer Support,High Urgency,0.948,0.7
+The live concert was electrifying! The band's energy was contagious.,Event Review,2023-07-10 08:50:13,Positive,Feature Request,Low Urgency,0.823,0.42
+I'm disappointed with the food at this restaurant. It was tasteless.,Zomato,2023-07-10 11:32:59,Negative,Feature Request,Low Urgency,0.942,0.358
+This song always puts me in a good mood. It's my go-to feel-good track!,Spotify,2023-07-10 14:20:05,Positive,Feature Request,Low Urgency,0.758,0.324
+The website is slow and unresponsive. Difficult to navigate.,Website Review,2023-07-10 17:15:22,Negative,Checkout Process,Low Urgency,0.92,0.325
+The roller coaster ride was exhilarating! Pure adrenaline rush!,Theme Park Review,2023-07-10 20:02:37,Positive,Onboarding,Low Urgency,0.873,0.371
+The product I ordered arrived damaged. Very disappointed with the packaging.,Online Store,2023-07-11 08:40:51,Negative,Checkout Process,High Urgency,0.962,0.251
+I'm captivated by this band's unique sound. They're a breath of fresh air!,Music Review,2023-07-11 11:22:17,Positive,Feature Request,Low Urgency,0.694,0.463
+The customer support was quick to respond and resolved my issue. Impressed!,Online Chat,2023-07-11 14:18:42,Positive,Customer Support,Low Urgency,0.953,0.919
+This restaurant has the best food. I highly recommend it!,Yelp Reviews,2023-07-11 17:30:15,Positive,Feature Request,Low Urgency,0.893,0.481
+The plot of this movie is confusing and hard to follow.,IMDb,2023-07-11 20:15:42,Negative,Feature Request,Low Urgency,0.699,0.374
+I'm addicted to this game. It's so much fun!,Gaming Forum,2023-07-12 09:05:59,Positive,Feature Request,Low Urgency,0.507,0.275
+The customer service at this hotel was terrible. Avoid at all costs.,Travel Website,2023-07-12 11:45:27,Negative,Feature Request,High Urgency,0.977,0.341
+This book bored me to tears. I couldn't finish it.,Goodreads,2023-07-12 14:30:18,Negative,Feature Request,Low Urgency,0.816,0.358
+I'm impressed with the sound quality of these headphones. Excellent!,Online Store,2023-07-12 17:10:36,Positive,Feature Request,Low Urgency,0.868,0.366
+The website design is sleek and user-friendly. Easy to navigate.,Website Testimonial,2023-07-13 08:50:59,Positive,Checkout Process,Low Urgency,0.809,0.297
+I had a terrible experience with their delivery service. Late and unprofessional.,Online Store,2023-07-13 11:25:27,Negative,Feature Request,High Urgency,0.974,0.341
+The concert was mind-blowing! The band knows how to put on a show.,Event Review,2023-07-13 14:05:42,Positive,Feature Request,Low Urgency,0.826,0.486
+I'm extremely disappointed with the customer support. No resolution.,Online Chat,2023-07-13 16:35:19,Negative,Customer Support,High Urgency,0.967,0.922
+The hotel staff were rude and unprofessional. Terrible customer service.,Hotel Review,2023-07-17 08:50:13,Negative,Feature Request,High Urgency,0.976,0.286
+The food at this restaurant was mediocre. Nothing special.,Zomato,2023-07-17 11:32:59,Negative,Feature Request,Low Urgency,0.652,0.507
+This song always puts me in a nostalgic mood. It reminds me of good times.,Spotify,2023-07-17 14:20:05,Positive,Feature Request,Low Urgency,0.662,0.326
+The website loading speed is frustratingly slow. Needs improvement.,Website Review,2023-07-17 17:15:22,Negative,Feature Request,Low Urgency,0.904,0.402
+The food at this cafe exceeded my expectations. Absolutely delicious!,Food Blog,2023-07-13 19:18:53,Positive,Feature Request,Low Urgency,0.909,0.377
+I'm disappointed with the ending of this TV show. It left too many unanswered questions.,TV Show Review,2023-07-14 08:32:41,Negative,Feature Request,Low Urgency,0.921,0.302
+This album is a masterpiece. Every song is a work of art!,Music Review,2023-07-14 11:05:27,Positive,Feature Request,Low Urgency,0.666,0.331
+The website layout is cluttered and confusing. Difficult to find information.,Website Review,2023-07-14 14:40:05,Negative,Checkout Process,Low Urgency,0.902,0.295
+The roller coaster at this theme park is a thrilling experience. A must-try!,Theme Park Review,2023-07-14 17:25:09,Positive,Feature Request,Low Urgency,0.887,0.474
+The product I ordered never arrived. Poor customer service.,Online Store,2023-07-15 08:50:13,Negative,Feature Request,High Urgency,0.966,0.262
+I'm in awe of this artist's talent. Their paintings are breathtaking!,Art Review,2023-07-15 12:30:08,Positive,Feature Request,Low Urgency,0.576,0.387
+The food at this restaurant was disappointing. Not worth the price.,Zomato,2023-07-15 15:45:32,Negative,Feature Request,Low Urgency,0.959,0.453
+This playlist is perfect for relaxation. Soothing and calming!,Spotify,2023-07-15 18:20:17,Positive,Onboarding,Low Urgency,0.63,0.35
+The website navigation is smooth and intuitive. I found what I needed quickly.,Website Testimonial,2023-07-15 21:05:44,Positive,Checkout Process,Low Urgency,0.897,0.363
+The ride on this cruise ship was an unforgettable experience. I loved every moment!,Travel Blog,2023-07-16 09:12:54,Positive,Feature Request,Low Urgency,0.898,0.452
+The product I received was of poor quality. It broke after a few uses.,Online Store,2023-07-16 11:45:32,Negative,Feature Request,High Urgency,0.926,0.28
+This book kept me hooked from start to finish. A captivating read!,Goodreads,2023-07-16 14:23:18,Positive,Checkout Process,Low Urgency,0.554,0.25
+The customer service at this store is outstanding. They truly care about their customers.,Retail Store,2023-07-16 17:05:46,Positive,Customer Support,Low Urgency,0.987,0.446
+I had a frustrating experience with their technical support. No resolution provided.,Online Helpdesk,2023-07-16 19:40:27,Negative,Customer Support,High Urgency,0.897,0.79
